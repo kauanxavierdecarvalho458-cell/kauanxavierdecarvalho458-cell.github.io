@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kauanxavierdecarvalho458_cell.twa",
+      "sha256_cert_fingerprints": [
+        "9D:6B:53:43:3C:A1:37:92:F5:92:D9:17:17:B1:3F:98:F1:A2:A3:A7:DB:C7:D4:F5:55:1B:25:BF:84:F6:0C:B6"
+      ]
+    }
+  }
+]
